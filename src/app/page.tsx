@@ -80,10 +80,10 @@ export default function Home() {
               <span className="font-serif-ja text-8xl text-s1 leading-none mb-6">椀</span>
               <div className="w-10 h-px bg-s2/40 mb-8" />
               <h3 className="font-serif-ja text-p2 text-base tracking-[0.1em] mb-4 font-medium">
-                選ばれた一椀
+                素地のまま、厚く。
               </h3>
               <p className="font-sans-ja text-sm text-p2/70 leading-[2] font-light">
-                食品衛生法基準に適合したものだけを扱う。人が食べられる品質を、すべての椀に。
+                つるつるでなく、ざらざらとした手触り。割れても欠片になる、そこに覚悟がある厚み。食品衛生法基準に適合した、嘘のない器。
               </p>
             </div>
 
@@ -144,6 +144,9 @@ export default function Home() {
           <div className="space-y-8 text-left">
             <p className="font-sans-ja text-n1 text-sm leading-[2.6] tracking-[0.05em]">
               愛犬のために選ぶものは、本来もっと静かに決められていい。派手な言葉やその時々の流行ではなく、「これなら置ける」と思える確かな基準で。
+            </p>
+            <p className="font-sans-ja text-n1 text-sm leading-[2.6] tracking-[0.05em]">
+              厚く、ざらざらとした椀。つるつるに磨かれていないからこそ、作り手の手が残る。割れたら割れた姿でまた使えるような、そういう器を基準にしたい。
             </p>
             <p className="font-sans-ja text-n1 text-sm leading-[2.6] tracking-[0.05em]">
               THE WAN STANDARD は、その考えから生まれました。商品を増やすことより先に、選び方の前提を整える。その積み重ねが、愛犬との暮らしを少しずつ整えていきます。
